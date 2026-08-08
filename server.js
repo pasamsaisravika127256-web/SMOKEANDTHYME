@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 5000;
 app.use(cors());
 app.use(express.json());
 
-const publicPath = path.join(__dirname, '..');
+const publicPath = __dirname;
 app.use(express.static(publicPath));
 
 app.post("/api/admin/login", (req, res) => {
